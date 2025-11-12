@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Tes</string>
+        <!-- String global untuk aplikasi -->
+        <string name="back_button_desc">Kembali</string>
+        <string name="total">Total Pengeluaran Bulan Ini</string>
+        <string name="add">Tambah</string>
+
+        <!-- Halaman 1: DashboardScreen -->
+        <string name="dashboard_title">Dashboard</string>
+        <string name="dashboard_welcome">Selamat Datang!</string>
+        <string name="dashboard_summary_label">Total Pengeluaran Bulan Ini:</string>
+        <string name="dashboard_summary_placeholder">Rp 0</string>
+        <!-- Contoh string dengan placeholder: "Total: %s" -->
+        <string name="dashboard_total_format">Total: %s</string>
+        <string name="dashboard_view_all_button">Lihat Semua Transaksi</string>
+
+        <!-- Halaman 2: TransactionListScreen -->
+        <string name="list_title">Daftar Transaksi</string>
+        <string name="list_add_expense_button">Tambah Pengeluaran</string>
+        <string name="list_empty_placeholder">Belum ada transaksi yang dicatat.</string>
+        <!-- Contoh string untuk item di list -->
+        <string name="list_item_format">%1$s - Rp %2$d</string> <!-- %1$s = Nama, %2$d = Jumlah -->
+
+        <!-- Halaman 3: AddExpenseScreen (Form) -->
+        <string name="form_title">Tambah Pengeluaran Baru</string>
+        <string name="form_label_expense_name">Nama Pengeluaran</string>
+        <string name="form_hint_expense_name">Contoh: Kopi Susu</string>
+        <string name="form_label_amount">Jumlah (Rp)</string>
+        <string name="form_hint_amount">Contoh: 22000</string>
+        <string name="form_label_category">Kategori</string>
+        <string name="form_label_date">Tanggal Transaksi</string>
+
+    </resources>
